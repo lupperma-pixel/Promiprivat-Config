@@ -46,16 +46,16 @@
   },
   "parser": {
     "article": "article",
-    "elements": "p, h2, h3, img, source, figcaption",
-    "gallery": "figure img, figure source, [class*=gallery] img, [class*=gallery] source, [class*=fotostrecke] img, [class*=gallery] [data-src]",
+    "elements": "p, h2, h3, figure img, figcaption, [class*=caption]:not(figcaption)",
+    "gallery": "[class*=gallery] img, [class*=fotostrecke] img, figure img",
     "hero": "meta[property=og:image]",
     "remove": "aside, nav, footer, [class*=advertisement]",
     "imageAttributes": [
       "data-srcset",
       "srcset",
       "data-original",
-      "data-src",
       "data-lazy-src",
+      "data-src",
       "url",
       "content",
       "src"
