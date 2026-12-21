@@ -4,11 +4,13 @@
   "theme": {
     "background": "#FFFFFF",
     "text": "#190606",
-    "titleSize": 24,
+    "titleSize": 21,
     "previewLines": 2,
     "showImages": true,
     "cardColor": "#FFFFFF",
-    "articleSize": 18
+    "articleSize": 18,
+    "accent": "#C90020",
+    "headlineFont": "serif"
   },
   "categories": [
     {
@@ -34,17 +36,20 @@
   ],
   "layout": {
     "cardRadius": 0,
-    "cardGap": 24,
+    "cardGap": 14,
     "subtitle": "STARS · ROYALS · BEAUTY & FASHION",
     "cardOrder": [
       "image",
       "title",
       "date",
-      "preview",
-      "link"
+      "preview"
     ],
     "imageGap": 16,
-    "imageRadius": 0
+    "imageRadius": 0,
+    "logoPrefix": "Bettinas",
+    "logoWord": "GALA",
+    "compactTabs": true,
+    "videoEnabled": true
   },
   "parser": {
     "article": "article",
