@@ -6,7 +6,9 @@
     "text": "#302723",
     "titleSize": 22,
     "previewLines": 3,
-    "showImages": true
+    "showImages": true,
+    "cardColor": "#FFFFFF",
+    "articleSize": 18
   },
   "categories": [
     {
@@ -29,5 +31,35 @@
       "name": "Lifestyle",
       "feed": "https://www.gala.de/feed/rss-lifestyle/"
     }
-  ]
+  ],
+  "layout": {
+    "cardRadius": 20,
+    "cardGap": 14,
+    "subtitle": "STARS  /  ROYALS  /  LIFESTYLE",
+    "cardOrder": [
+      "image",
+      "date",
+      "title",
+      "preview",
+      "link"
+    ]
+  },
+  "parser": {
+    "article": "article",
+    "elements": "p, h2, h3, img, source, figcaption",
+    "gallery": "figure img, figure source, [class*=gallery] img, [class*=gallery] source, [class*=fotostrecke] img, [class*=gallery] [data-src]",
+    "hero": "meta[property=og:image]",
+    "remove": "aside, nav, footer, [class*=advertisement]",
+    "imageAttributes": [
+      "data-srcset",
+      "srcset",
+      "data-original",
+      "data-src",
+      "data-lazy-src",
+      "url",
+      "content",
+      "src"
+    ],
+    "dedupQuery": true
+  }
 }
