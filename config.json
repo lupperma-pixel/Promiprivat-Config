@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "appName": "PromiPrivat",
+  "theme": {
+    "background": "#FAF6F0",
+    "text": "#302723"
+  },
+  "categories": [
+    {
+      "name": "Aktuell",
+      "feed": "https://www.gala.de/feed/standard-rss/"
+    },
+    {
+      "name": "Stars",
+      "feed": "https://www.gala.de/feed/rss-news/"
+    },
+    {
+      "name": "Royals",
+      "feed": "https://www.gala.de/feed/rss-royals/"
+    },
+    {
+      "name": "Beauty & Fashion",
+      "feed": "https://www.gala.de/feed/rss-beauty-fashion/"
+    },
+    {
+      "name": "Lifestyle",
+      "feed": "https://www.gala.de/feed/rss-lifestyle/"
+    }
+  ]
+}
