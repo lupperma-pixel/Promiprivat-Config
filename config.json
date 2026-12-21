@@ -68,5 +68,16 @@
       "src"
     ],
     "dedupQuery": true
+  },
+  "popup": {
+    "enabled": false,
+    "id": "welcome-1",
+    "title": "Hallo Bettina!",
+    "message": "Viel Spaß beim Lesen deiner persönlichen GALA.",
+    "button": "Weiterlesen",
+    "frequency": "once",
+    "startDate": "",
+    "endDate": "",
+    "imageUrl": ""
   }
 }
