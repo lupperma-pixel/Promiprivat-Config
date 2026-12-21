@@ -47,17 +47,17 @@
   "parser": {
     "article": "article",
     "elements": "p, h2, h3, figure img, figcaption, [class*=caption]:not(figcaption)",
-    "gallery": "[class*=gallery] img, [class*=fotostrecke] img, figure img",
+    "gallery": "figure img, [class*=gallery] img, [class*=fotostrecke] img",
     "hero": "meta[property=og:image]",
     "remove": "aside, nav, footer, [class*=advertisement]",
     "imageAttributes": [
+      "data-original",
       "data-srcset",
       "srcset",
-      "data-original",
       "data-lazy-src",
       "data-src",
-      "url",
       "content",
+      "url",
       "src"
     ],
     "dedupQuery": true
