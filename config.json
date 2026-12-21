@@ -3,7 +3,10 @@
   "appName": "PromiPrivat",
   "theme": {
     "background": "#FAF6F0",
-    "text": "#302723"
+    "text": "#302723",
+    "titleSize": 22,
+    "previewLines": 3,
+    "showImages": true
   },
   "categories": [
     {
