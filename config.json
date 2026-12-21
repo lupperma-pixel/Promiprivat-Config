@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "appName": "PromiPrivat",
   "theme": {
-    "background": "#FAF6F0",
-    "text": "#302723",
-    "titleSize": 22,
-    "previewLines": 3,
+    "background": "#FFFFFF",
+    "text": "#190606",
+    "titleSize": 24,
+    "previewLines": 2,
     "showImages": true,
     "cardColor": "#FFFFFF",
     "articleSize": 18
@@ -33,16 +33,18 @@
     }
   ],
   "layout": {
-    "cardRadius": 20,
-    "cardGap": 14,
-    "subtitle": "STARS  /  ROYALS  /  LIFESTYLE",
+    "cardRadius": 0,
+    "cardGap": 24,
+    "subtitle": "STARS · ROYALS · BEAUTY & FASHION",
     "cardOrder": [
       "image",
-      "date",
       "title",
+      "date",
       "preview",
       "link"
-    ]
+    ],
+    "imageGap": 16,
+    "imageRadius": 0
   },
   "parser": {
     "article": "article",
